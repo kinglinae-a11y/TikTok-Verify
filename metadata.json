@@ -1,0 +1,6 @@
+{
+  "name": "TokVerify",
+  "description": "Watch TikTok-style videos, text/chat with creators, and get verified instantly with 0 followers!",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
